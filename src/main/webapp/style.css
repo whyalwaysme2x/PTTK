@@ -1,0 +1,270 @@
+/* style.css - Giao diện chung cho hệ thống Online Department Store */
+
+:root {
+    --primary: #2c3e50;
+    --primary-dark: #1c2833;
+    --accent: #27ae60;
+    --accent-dark: #1e8449;
+    --danger: #c0392b;
+    --light-bg: #f4f6f9;
+    --card-bg: #ffffff;
+    --border-color: #dfe4ea;
+    --text-main: #2d3436;
+    --muted: #7f8c8d;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--light-bg);
+    color: var(--text-main);
+}
+
+/* Header */
+
+.app-header {
+    background: linear-gradient(90deg, var(--primary), var(--primary-dark));
+    color: #fff;
+    padding: 12px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.app-header .title {
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.app-header .subtitle {
+    font-size: 13px;
+    color: #ecf0f1;
+}
+
+/* Layout */
+
+.app-container {
+    display: flex;
+    min-height: calc(100vh - 60px);
+}
+
+.app-sidebar {
+    width: 220px;
+    background: #ffffff;
+    border-right: 1px solid var(--border-color);
+    padding: 16px 0;
+}
+
+.app-sidebar h4 {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding: 0 20px;
+    margin-bottom: 12px;
+}
+
+.app-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.app-nav li {
+    margin-bottom: 4px;
+}
+
+.app-nav a {
+    display: block;
+    padding: 8px 20px;
+    text-decoration: none;
+    color: var(--text-main);
+    font-size: 14px;
+}
+
+.app-nav a:hover {
+    background: var(--light-bg);
+}
+
+.app-nav a.active {
+    background: var(--primary);
+    color: #fff;
+}
+
+/* Content */
+
+.app-content {
+    flex: 1;
+    padding: 20px 28px 40px;
+}
+
+.page-title {
+    font-size: 20px;
+    margin: 0 0 4px 0;
+}
+
+.page-subtitle {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+/* Card */
+
+.card {
+    background: var(--card-bg);
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.03);
+}
+
+.card h3 {
+    margin-top: 0;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* Form */
+
+form label {
+    display: block;
+    margin: 6px 0 3px;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="email"] {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+input[type="email"]:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px rgba(39, 174, 96, 0.12);
+}
+
+.form-row {
+    display: flex;
+    gap: 16px;
+}
+
+.form-col {
+    flex: 1;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 4px;
+    border: none;
+    background: var(--primary);
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: var(--primary-dark);
+}
+
+.btn-accent {
+    background: var(--accent);
+}
+
+.btn-accent:hover {
+    background: var(--accent-dark);
+}
+
+.btn-danger {
+    background: var(--danger);
+}
+
+.btn-danger:hover {
+    background: #922b21;
+}
+
+.btn-link {
+    background: transparent;
+    color: var(--primary);
+}
+
+/* Table */
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.table th,
+.table td {
+    border: 1px solid var(--border-color);
+    padding: 6px 8px;
+    text-align: left;
+}
+
+.table th {
+    background: #f0f3f7;
+    font-weight: 600;
+}
+
+/* Messages */
+
+.message {
+    padding: 8px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.message-error {
+    background: #fdecea;
+    color: #c0392b;
+    border: 1px solid #f5b7b1;
+}
+
+.message-success {
+    background: #eafaf1;
+    color: #1e8449;
+    border: 1px solid #a9dfbf;
+}
+
+/* Login page layout */
+
+.login-wrapper {
+    max-width: 420px;
+    margin: 70px auto;
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.login-header h2 {
+    margin: 0;
+}
+
+.login-links {
+    margin-top: 10px;
+    font-size: 13px;
+    text-align: center;
+}
